@@ -1,0 +1,149 @@
+Future Interns – Task 3
+AI SEO Blog & Content Cluster Generator for Business Websites
+
+Project Topic:
+Smart Traffic Management System
+
+Business Type:
+AI-powered smart city traffic management solution
+
+Main SEO Topic:
+How AI Smart Traffic Management Can Reduce City Traffic Congestion
+
+
+============================================================
+PROMPT 1: KEYWORD RESEARCH
+============================================================
+
+Act as an expert SEO strategist.
+
+Create keyword research for a business website.
+
+Business: Smart Traffic Management System
+Business Type: AI-powered smart city traffic management solution
+Target Audience: city traffic departments, smart city planners, commuters, and government road authorities
+Main Topic: How AI Smart Traffic Management Can Reduce City Traffic Congestion
+
+Generate:
+1. Main SEO keyword
+2. 10 supporting keywords
+3. 5 long-tail keywords
+4. Search intent
+5. Suggested CTA
+
+Keep the output professional and SEO-focused.
+
+
+============================================================
+PROMPT 2: CONTENT CLUSTER PLAN
+============================================================
+
+Act as an SEO content strategist.
+
+Create a content cluster plan for a Smart Traffic Management System business website.
+
+Main Pillar Topic:
+How AI Smart Traffic Management Can Reduce City Traffic Congestion
+
+Generate:
+1. One pillar blog topic
+2. Five supporting blog topics
+3. Target keyword for each blog
+4. Search intent for each blog
+5. Suggested internal linking structure
+
+Keep the output professional and suitable for a business website.
+
+
+============================================================
+PROMPT 3: PILLAR BLOG OUTLINE
+============================================================
+
+Act as a professional SEO content writer.
+
+Create a detailed SEO blog outline for:
+
+How AI Smart Traffic Management Can Reduce City Traffic Congestion
+
+Include:
+- H1, H2, and H3 headings
+- Introduction
+- AI-based traffic monitoring
+- Intelligent signal control
+- Emergency vehicle priority
+- Congestion reduction
+- Pollution and fuel saving
+- Smart city benefits
+- Conclusion with CTA
+
+Keep the outline clear, professional, and suitable for a business website.
+
+
+============================================================
+PROMPT 4: FULL SEO BLOG ARTICLE
+============================================================
+
+Act as a professional SEO blog writer.
+
+Write a complete SEO-optimized blog article on:
+
+How AI Smart Traffic Management Can Reduce City Traffic Congestion
+
+Requirements:
+- 800 to 1200 words
+- Human and professional tone
+- Use the keyword "AI smart traffic management system" naturally
+- Explain real-world traffic problems
+- Explain AI-based traffic monitoring
+- Explain intelligent signal control
+- Mention emergency vehicle priority
+- Mention reduced congestion, lower pollution, fuel saving, faster travel, and safer roads
+- Include headings and subheadings
+- End with a strong CTA for smart city adoption
+
+Make the article suitable for a business website targeting smart city planners, city traffic departments, commuters, and government road authorities.
+
+
+============================================================
+PROMPT 5: META TITLES AND META DESCRIPTIONS
+============================================================
+
+Act as an SEO specialist.
+
+Create 5 SEO title options and 5 meta descriptions for this blog:
+
+How AI Smart Traffic Management Can Reduce City Traffic Congestion
+
+Rules:
+- SEO title should be under 60 characters
+- Meta description should be under 160 characters
+- Include keywords related to AI traffic management, smart cities, and congestion reduction
+- Make the titles click-worthy and professional
+- Make the descriptions suitable for a business website
+
+
+============================================================
+PROMPT 6: INTERNAL LINKING PLAN
+============================================================
+
+Act as an SEO content strategist.
+
+Create an internal linking plan for this content cluster:
+
+Pillar Blog:
+How AI Smart Traffic Management Can Reduce City Traffic Congestion
+
+Supporting Blogs:
+1. Benefits of Real-Time Traffic Monitoring in Smart Cities
+2. How Intelligent Signal Control Reduces Waiting Time
+3. Emergency Vehicle Priority Using AI Traffic Systems
+4. Role of AI Cameras and Sensors in Traffic Management
+5. How Smart Traffic Systems Reduce Pollution and Fuel Wastage
+
+Explain:
+- Which blogs should link to the pillar blog
+- Which blogs should link to each other
+- Suggested anchor text for every internal link
+- How this linking structure improves SEO authority
+
+Keep the output professional, clear, and suitable for a business website.
