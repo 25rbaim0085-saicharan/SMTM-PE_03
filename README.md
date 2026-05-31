@@ -43,7 +43,7 @@ The project includes a full SEO content pack suitable for a business website tar
 
 This repository contains the following Task 3 deliverables:
 
-- `prompts_used.txt` – Prompts used to generate SEO content
+- `prompts_used(1).txt` – Prompts used to generate SEO content
 - `keyword_research.txt` – Main keyword, supporting keywords, long-tail keywords, search intent, and CTA
 - `content_cluster_plan.txt` – Pillar blog topic, supporting blog topics, keywords, search intent, and linking structure
 - `pillar_blog_outline.txt` – Detailed SEO blog outline with H1, H2, and H3 headings
